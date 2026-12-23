@@ -4,6 +4,7 @@ import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
 
 import com.ruralMart.api.bearertokenutility.TokenUtility;
+import com.ruralMart.api.genericutility.ExcelUtility;
 import com.ruralMart.api.genericutility.FileUtility;
 import com.ruralMart.api.genericutility.JavaUtility;
 import com.ruralMart.api.pojoutility.RegistrationPojo;
@@ -29,6 +30,8 @@ public class BaseApiClass {
     public static String token;
 
     public FileUtility fUtil = new FileUtility();
+    public JavaUtility jutil= new JavaUtility();
+    public ExcelUtility excelUtil= new ExcelUtility();
   
 
     @BeforeSuite
@@ -54,6 +57,9 @@ public class BaseApiClass {
         //to handle SSLHandshakeException
         builder.setRelaxedHTTPSValidation();
         
+        //Shhoper id for the user
+      //  builder.addPathParam("shopperId", 549548);
+        
         //to build all the preconditions
         reqSpecObj = builder.build();
 
@@ -62,6 +68,8 @@ public class BaseApiClass {
         
         //expected response in content type
         resBuilder.expectContentType(ContentType.JSON);
+        
+        
         
         //to build all the expected response
         respSpecObj = resBuilder.build();

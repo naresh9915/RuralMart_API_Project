@@ -9,8 +9,9 @@ public class JavaUtility {
 
 	public int getRandomNumber() { 
 		Random ranDom = new Random();
-		int ranDomNumber = ranDom.nextInt(5000);
-		return ranDomNumber;
+		
+		 int randomNumber = ranDom.nextInt(9000) + 1000;
+		return randomNumber;
 	}
 	
 	public String getSystemDateYYYYDDMM() {
