@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="shopper_profile.Shopper_RegisterTest">
+      <class name="shopper_Order.Shopper_Order">
         <methods>
           <include name="configAS"/>
-          <include name="updateShopperTest"/>
+          <include name="place_order_from_cart"/>
           <include name="configBS"/>
+          <include name="addToCartTest"/>
         </methods>
-      </class> <!-- shopper_profile.Shopper_RegisterTest -->
+      </class> <!-- shopper_Order.Shopper_Order -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
