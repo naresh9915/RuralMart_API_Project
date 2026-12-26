@@ -13,7 +13,7 @@ import io.restassured.response.Response;
 
 import static io.restassured.RestAssured.*;
 
-public class Shopper_Order extends BaseApiClass {
+public class Shopper_OrderTest extends BaseApiClass {
 
     int shopperId = 549548;
 
