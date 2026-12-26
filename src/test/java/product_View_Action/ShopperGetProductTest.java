@@ -11,7 +11,8 @@ import static io.restassured.RestAssured.*;
 @Listeners(com.ruralMart.api.listnerutility.ListnerUtility.class)
 public class ShopperGetProductTest extends BaseApiClass {
 	
-	@Test
+	//return default product
+	@Test(priority = 1)
 	public void getProductTest() throws IOException {
 		
 		given()
@@ -21,6 +22,19 @@ public class ShopperGetProductTest extends BaseApiClass {
 		.then()
 		.spec(respSpecObj)
 		.statusCode(200)
+		.log().body();
+	}
+	
+	@Test(priority = 2)
+	//return all the products
+	public void getAllProductsTest() {
+		given()
+		.spec(reqSpecObj)
+		.when()
+		.get(Endpoints.all_products)
+		.then()
+		//.spec(respSpecObj)
+		//.statusCode(200)
 		.log().body();
 	}
 }
