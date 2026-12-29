@@ -33,5 +33,8 @@ public interface Endpoints {
 	public String update_Order ="/shoppers/{shopperId}/orders/{orderId}";
 	
 	public String generate_Invoice ="/shoppers/{shopperId}/orders/{orderId}/invoice";
+	
+	//endpoints for Shopper Address
+	public String add_new_Address ="/shoppers/{shopperId}/address";
 
 }

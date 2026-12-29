@@ -1,3 +1,16 @@
 "userId": 549548,
 productId": 24517
 quantity": 1,
+
+"data": {
+        "addressId": 198575,
+        "name": "Naresh Kumar",
+        "type": "HOME",
+        "buildingInfo": "Building A",
+        "streetInfo": "BTM Layout",
+        "landmark": "Near Metro Station",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "country": "India",
+        "pincode": "432101",
+        "phone": "9876543210"
