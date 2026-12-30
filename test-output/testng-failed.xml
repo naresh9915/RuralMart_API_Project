@@ -5,10 +5,9 @@
     <classes>
       <class name="shopper_Order.Shopper_Order">
         <methods>
+          <include name="getInvoiceTest"/>
           <include name="configAS"/>
-          <include name="place_order_from_cart"/>
           <include name="configBS"/>
-          <include name="addToCartTest"/>
         </methods>
       </class> <!-- shopper_Order.Shopper_Order -->
     </classes>
