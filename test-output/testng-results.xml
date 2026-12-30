@@ -11,30 +11,30 @@
       <![CDATA[onTestSuccess]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-12-29T10:30:45 IST" name="Default suite" finished-at="2026-12-29T10:30:48 IST" duration-ms="3707">
+  <suite started-at="2026-12-29T11:17:48 IST" name="Default suite" finished-at="2026-12-29T11:17:52 IST" duration-ms="3814">
     <groups>
     </groups>
-    <test started-at="2026-12-29T10:30:45 IST" name="Default test" finished-at="2026-12-29T10:30:48 IST" duration-ms="3707">
+    <test started-at="2026-12-29T11:17:48 IST" name="Default test" finished-at="2026-12-29T11:17:52 IST" duration-ms="3814">
       <class name="product_View_Action.ShopperGetProductTest">
-        <test-method is-config="true" signature="configBS()[pri:0, instance:product_View_Action.ShopperGetProductTest@24aed80c]" started-at="2026-12-29T10:30:42 IST" name="configBS" finished-at="2026-12-29T10:30:45 IST" duration-ms="2464" status="PASS">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:product_View_Action.ShopperGetProductTest@279fedbd]" started-at="2026-12-29T11:17:45 IST" name="configBS" finished-at="2026-12-29T11:17:48 IST" duration-ms="3400" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configBS -->
-        <test-method signature="getProductTest()[pri:1, instance:product_View_Action.ShopperGetProductTest@24aed80c]" started-at="2026-12-29T10:30:45 IST" name="getProductTest" finished-at="2026-12-29T10:30:48 IST" duration-ms="3435" status="PASS">
+        <test-method signature="getProductTest()[pri:1, instance:product_View_Action.ShopperGetProductTest@279fedbd]" started-at="2026-12-29T11:17:48 IST" name="getProductTest" finished-at="2026-12-29T11:17:52 IST" duration-ms="3258" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[onTestSuccess]]>
             </line>
           </reporter-output>
         </test-method> <!-- getProductTest -->
-        <test-method signature="getAllProductsTest()[pri:2, instance:product_View_Action.ShopperGetProductTest@24aed80c]" started-at="2026-12-29T10:30:48 IST" name="getAllProductsTest" finished-at="2026-12-29T10:30:48 IST" duration-ms="235" status="PASS">
+        <test-method signature="getAllProductsTest()[pri:2, instance:product_View_Action.ShopperGetProductTest@279fedbd]" started-at="2026-12-29T11:17:52 IST" name="getAllProductsTest" finished-at="2026-12-29T11:17:52 IST" duration-ms="514" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[onTestSuccess]]>
             </line>
           </reporter-output>
         </test-method> <!-- getAllProductsTest -->
-        <test-method is-config="true" signature="configAS()[pri:0, instance:product_View_Action.ShopperGetProductTest@24aed80c]" started-at="2026-12-29T10:30:48 IST" name="configAS" finished-at="2026-12-29T10:30:48 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="configAS()[pri:0, instance:product_View_Action.ShopperGetProductTest@279fedbd]" started-at="2026-12-29T11:17:53 IST" name="configAS" finished-at="2026-12-29T11:17:53 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configAS -->
