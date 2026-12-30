@@ -2,17 +2,16 @@ package shopper_Address;
 
 import static org.hamcrest.Matchers.*;
 import org.testng.annotations.Test;
-
 import com.ruralMart.api.baseClass.BaseApiClass;
 import com.ruralMart.api.constant.endpoint.Endpoints;
 import com.ruralMart.api.pojoutility.AddressPojo;
 
 import static io.restassured.RestAssured.*;
 
-public class Shopper_Address extends BaseApiClass  {
+public class Shopper_AddressTest extends BaseApiClass  {
 
 	@Test
-	public void addNewAddress() {
+	public void addNewAddressTest() {
 		 AddressPojo address = new AddressPojo(
 		            0,
 		            "Building A",

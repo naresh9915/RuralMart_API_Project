@@ -5,12 +5,10 @@ import com.ruralMart.api.baseClass.BaseApiClass;
 import com.ruralMart.api.constant.endpoint.Endpoints;
 import com.ruralMart.api.pojoutility.AddressPojo;
 import com.ruralMart.api.pojoutility.OrderPojo;
-
 import io.restassured.response.Response;
-
 import static io.restassured.RestAssured.*;
 
-public class Shopper_Order extends BaseApiClass {
+public class Shopper_OrderTest extends BaseApiClass {
 
     int shopperId = 549548;
     String orderId;
